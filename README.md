@@ -4,7 +4,7 @@
 
 I design embedded hardware and firmware for robotics, UAVs, industrial electronics, and autonomous systems, from schematic to flight test. I've delivered production-ready KiCad designs for international freelance clients, with additional background in RF/wireless systems (LoRa FHSS, SDR) and embedded C/C++ firmware across STM32/ESP32 platforms.
 
-Currently an **Autonomous Drone Engineer (Contract)** at NinjaTech and freelance **Embedded Systems & UAV Engineer** on Upwork, studying **Electronics and Computer Engineering** at Thapar Institute of Engineering and Technology (Aug 2023 to Aug 2027).
+Currently a freelance **Embedded Systems & UAV Engineer** on Upwork, studying **Electronics and Computer Engineering** at Thapar Institute of Engineering and Technology (Aug 2023 to Aug 2027).
 
 [Portfolio](https://arnavv456.github.io/portfolio/) | [LinkedIn](https://www.linkedin.com/in/arnav-verma-826028280/) | [Upwork](https://www.upwork.com/freelancers/~01e00dc58939ea215e?mp_source=share) | [Email](mailto:arnav04verma@gmail.com)
 
