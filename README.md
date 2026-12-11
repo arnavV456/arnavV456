@@ -1,23 +1,33 @@
-# Arnav Verma
+<p align="center">
+  <img src="assets/hero.svg" width="100%" alt="Arnav Verma: embedded systems and UAV engineer. Power electronics, PCBs and firmware for robots and UAVs, from schematic to flight test.">
+</p>
 
-Embedded systems and UAV engineer: power electronics, PCB design and firmware, from schematic to flight test.
+<p align="center">
+  <a href="https://arnavv456.github.io/portfolio/"><img src="assets/btn-portfolio.png" width="24%" alt="Portfolio"></a>
+  <a href="https://www.linkedin.com/in/arnav-verma-826028280/"><img src="assets/btn-linkedin.png" width="24%" alt="LinkedIn"></a>
+  <a href="https://www.upwork.com/freelancers/~01e00dc58939ea215e?mp_source=share"><img src="assets/btn-upwork.png" width="24%" alt="Upwork"></a>
+  <a href="mailto:arnav04verma@gmail.com"><img src="assets/btn-email.png" width="24%" alt="Email"></a>
+</p>
 
-Electronics and Computer Engineering at Thapar Institute (2023–2027) · Freelance on Upwork
+<br>
 
-[Portfolio](https://arnavv456.github.io/portfolio/) · [LinkedIn](https://www.linkedin.com/in/arnav-verma-826028280/) · [Upwork](https://www.upwork.com/freelancers/~01e00dc58939ea215e?mp_source=share) · [Email](mailto:arnav04verma@gmail.com)
+<a href="https://github.com/arnavV456/mavforge"><img src="assets/mavforge.png" width="100%" alt="MAVForge: open-source toolkit to design, validate and simulate custom MAVLink messages, generate the code for ArduPilot, PX4, QGroundControl, Mission Planner, MAVSDK and Wireshark, and find out why messages get dropped."></a>
 
-### Building now
+<a href="https://arnavv456.github.io/mavforge/studio/"><img src="assets/mavforge-studio.gif" width="100%" alt="The MAVForge studio catches a message ID that clashes with an upstream dialect, and one click picks a free one."></a>
 
-**[MAVForge](https://github.com/arnavV456/mavforge)**: open-source toolkit for custom MAVLink messages. Design and validate them in the browser, generate ArduPilot, PX4, QGroundControl, Mission Planner and MAVSDK integrations, and find out why messages get dropped. [Try it in your browser →](https://arnavv456.github.io/mavforge/studio/)
+<p align="center"><sub>The studio flags a message ID that clashes with an upstream dialect, and one click picks a free one. <a href="https://arnavv456.github.io/mavforge/studio/"><b>Try it in your browser →</b></a></sub></p>
 
-### Selected work
+<br>
 
-- **[Isolated USB radio-to-PC interface](https://arnavv456.github.io/portfolio/projects/usb-radio-interface.html)**: fully isolated USB-to-radio interface for a commercial telecom client
-- **[6S UAV power distribution board](https://arnavv456.github.io/portfolio/projects/6s-uav-pdb.html)**: protected 80 A ESC bus with dual 5 A regulated rails
-- **[INA228 precision power monitor](https://arnavv456.github.io/portfolio/projects/ina228-power-monitor.html)**: in-line UAV power measurement rated ~90 A
-- **[Heavy-lift disaster-response UAV](https://arnavv456.github.io/portfolio/projects/disaster-response-uav.html)**: coaxial UAV with Pixhawk + Raspberry Pi, autonomous survivor detection, 5 kg payload
-- **[nRF52840 BLE sensor node](https://arnavv456.github.io/portfolio/projects/nrf-ble-sensor-node.html)**: 30×35 mm, USB-C charging, hand-routed PCB antenna
+<a href="https://arnavv456.github.io/portfolio/projects/disaster-response-uav.html"><img src="assets/uav.webp" width="100%" alt="Heavy-lift UAV for disaster response: custom coaxial airframe, Pixhawk and Raspberry Pi, 22 minutes endurance, 5 kg payload, 1000 mm wheelbase."></a>
 
-More on the [portfolio](https://arnavv456.github.io/portfolio/projects.html).
+<p align="center">
+  <a href="https://arnavv456.github.io/portfolio/projects/usb-radio-interface.html"><img src="assets/radio.png" width="49%" alt="Isolated USB radio-to-PC interface for a commercial telecom client"></a>
+  <a href="https://arnavv456.github.io/portfolio/projects/6s-uav-pdb.html"><img src="assets/pdb.png" width="49%" alt="6S UAV power distribution board: 80 A trunk, two 5 A regulated rails"></a>
+  <a href="https://arnavv456.github.io/portfolio/projects/ina228-power-monitor.html"><img src="assets/ina.png" width="49%" alt="INA228 precision power monitor: 24-bit, 1 milliohm Kelvin shunt, about 90 A"></a>
+  <a href="https://arnavv456.github.io/portfolio/projects/nrf-ble-sensor-node.html"><img src="assets/nrf.png" width="49%" alt="nRF52840 BLE sensor node: 30 by 35 mm, 4-layer, hand-routed 50 ohm antenna feed"></a>
+</p>
 
-**Stack:** C, C++, Python · STM32, ESP32, nRF52 · KiCad · PX4, ArduPilot, MAVLink · ROS 2 · LoRa, SDR
+<img src="assets/stack.png" width="100%" alt="Stack. Firmware: C, C++, Python, STM32, ESP32, nRF52, Arduino, PlatformIO. Hardware: KiCad, power electronics, RF (LoRa FHSS, SDR), UART, SPI, I2C, CAN, RS485. Autonomy: PX4, ArduPilot, MAVLink, ROS 2, Raspberry Pi, Jetson, OpenCV, Linux.">
+
+<p align="center"><sub>More projects on the <a href="https://arnavv456.github.io/portfolio/projects.html">portfolio</a> · Open to freelance work, research collaborations and consulting</sub></p>
