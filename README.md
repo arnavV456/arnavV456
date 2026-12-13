@@ -9,6 +9,17 @@
   <a href="mailto:arnav04verma@gmail.com"><img src="assets/btn-email.png" width="24%" alt="Email"></a>
 </p>
 
+Embedded systems and UAV engineer. I design power electronics, PCBs and bare-metal firmware for drones and robots, and take them from schematic to flight test.
+
+- Building [MAVForge](https://github.com/arnavV456/mavforge), an open-source toolkit for custom MAVLink messages, with a browser studio and a PyPI package.
+- Head of Avionics at Team Sammpaati, Thapar Institute, on a drone-swarm project.
+- Freelance embedded and PCB engineer on Upwork.
+- ECE at Thapar Institute of Engineering and Technology, graduating 2027.
+
+**Firmware:** C, C++, Python, STM32 (register level), ESP32, nRF52, FreeRTOS<br>
+**Hardware:** KiCad, power electronics, precision analog, RF, UART, SPI, I2C, CAN, RS485<br>
+**Autonomy:** PX4, ArduPilot, MAVLink, ROS 2, Raspberry Pi, Jetson, OpenCV
+
 <br>
 
 <a href="https://github.com/arnavV456/mavforge"><img src="assets/mavforge.png" width="100%" alt="MAVForge: open-source toolkit to design, validate and simulate custom MAVLink messages, generate the code for ArduPilot, PX4, QGroundControl, Mission Planner, MAVSDK and Wireshark, and find out why messages get dropped."></a>
