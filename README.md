@@ -20,7 +20,10 @@ Embedded systems and UAV engineer. I design power electronics, PCBs and bare-met
 **Hardware:** KiCad, power electronics, precision analog, RF, UART, SPI, I2C, CAN, RS485<br>
 **Autonomy:** PX4, ArduPilot, MAVLink, ROS 2, Raspberry Pi, Jetson, OpenCV
 
-<br>
+<picture>
+  <source media="(prefers-color-scheme: light)" srcset="assets/h-building-light.svg">
+  <img src="assets/h-building.svg" width="100%" alt="01 · Building now: MAVForge">
+</picture>
 
 <a href="https://github.com/arnavV456/mavforge"><img src="assets/mavforge.png" width="100%" alt="MAVForge: open-source toolkit to design, validate and simulate custom MAVLink messages, generate the code for ArduPilot, PX4, QGroundControl, Mission Planner, MAVSDK and Wireshark, and find out why messages get dropped."></a>
 
@@ -28,7 +31,10 @@ Embedded systems and UAV engineer. I design power electronics, PCBs and bare-met
 
 <p align="center"><sub>The studio flags a message ID that clashes with an upstream dialect, and one click picks a free one. <a href="https://arnavv456.github.io/mavforge/studio/"><b>Try it in your browser →</b></a></sub></p>
 
-<br>
+<picture>
+  <source media="(prefers-color-scheme: light)" srcset="assets/h-hardware-light.svg">
+  <img src="assets/h-hardware.svg" width="100%" alt="02 · Designed, built, flown: Hardware and flight">
+</picture>
 
 <a href="https://arnavv456.github.io/portfolio/projects/disaster-response-uav.html"><img src="assets/uav.webp" width="100%" alt="Heavy-lift UAV for disaster response: custom coaxial airframe, Pixhawk and Raspberry Pi, 22 minutes endurance, 5 kg payload, 1000 mm wheelbase."></a>
 
@@ -39,6 +45,16 @@ Embedded systems and UAV engineer. I design power electronics, PCBs and bare-met
   <a href="https://arnavv456.github.io/portfolio/projects/nrf-ble-sensor-node.html"><img src="assets/nrf.png" width="49%" alt="nRF52840 BLE sensor node: 30 by 35 mm, 4-layer, hand-routed 50 ohm antenna feed"></a>
 </p>
 
+<picture>
+  <source media="(prefers-color-scheme: light)" srcset="assets/h-toolbox-light.svg">
+  <img src="assets/h-toolbox.svg" width="100%" alt="03 · Day to day: Toolbox">
+</picture>
+
 <img src="assets/stack.png" width="100%" alt="Stack. Firmware: C, C++, Python, STM32, ESP32, nRF52, Arduino, PlatformIO. Hardware: KiCad, power electronics, RF (LoRa FHSS, SDR), UART, SPI, I2C, CAN, RS485. Autonomy: PX4, ArduPilot, MAVLink, ROS 2, Raspberry Pi, Jetson, OpenCV, Linux.">
+
+<picture>
+  <source media="(prefers-color-scheme: light)" srcset="assets/footer-light.svg">
+  <img src="assets/footer.svg" width="100%" alt="Thanks for stopping by">
+</picture>
 
 <p align="center"><sub>More projects on the <a href="https://arnavv456.github.io/portfolio/projects.html">portfolio</a> · Open to freelance work, research collaborations and consulting</sub></p>
